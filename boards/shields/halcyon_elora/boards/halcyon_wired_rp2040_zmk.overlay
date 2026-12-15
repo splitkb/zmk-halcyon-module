@@ -43,7 +43,7 @@
         led_strip: led_strip {
             status = "okay";
             gpios = <&halcyon_conn 25 GPIO_ACTIVE_HIGH>; /* GPIO for WS2812 data line */
-            chain-length = <31>;                    /* Number of LEDs */
+            chain-length = <HALCYON_LED_CHAIN_LENGTH>;
             color-mapping = <LED_COLOR_ID_GREEN
                              LED_COLOR_ID_RED
                              LED_COLOR_ID_BLUE>;

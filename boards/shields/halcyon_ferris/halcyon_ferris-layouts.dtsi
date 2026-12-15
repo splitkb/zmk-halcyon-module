@@ -1,5 +1,9 @@
 #include <physical_layouts.dtsi>
 
+/* Number of RGB LEDs on each half; VIK modules can extend the chain.
+ * Defined here as every shield of this keyboard (also the dongle) includes this file. */
+#define HALCYON_LED_CHAIN_LENGTH 23
+
 / {
     splitkb_halcyon_ferris: splitkb_halcyon_ferris {
         compatible = "zmk,physical-layout";

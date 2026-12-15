@@ -1,0 +1,34 @@
+/*
+ * Copyright (c) 2026 Splitkb.com
+ *
+ * SPDX-License-Identifier: MIT
+ */
+
+/ {
+    chosen {
+        zmk,kscan = &kscan_composite;
+    };
+};
+
+&kscan_halcyon {
+    status = "okay";
+    wakeup-source;
+    input-gpios 
+        = <&vik_conn 5 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
+        , <&vik_conn 3 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>
+        ;
+};
+
+&kscan_composite {
+    status = "okay";
+    wakeup-source;
+};
+
+/* RGB LEDs on this module, chained after the keyboard's last LED */
+#define HALCYON_VIK_LED_COUNT 2
+
+#ifdef HALCYON_LED_CHAIN_LENGTH
+&led_strip {
+    chain-length = <(HALCYON_LED_CHAIN_LENGTH + HALCYON_VIK_LED_COUNT)>;
+};
+#endif

@@ -1,0 +1,9 @@
+file_format: "1"
+id: mod_2switch
+name: Halcyon 2 Switch Module
+type: shield
+url: https://splitkb.com
+requires: [vik]
+features:
+  - keys
+  - underglow

@@ -54,6 +54,18 @@ include:
   shield: halcyon_kyria_right mod_battery_coincell mod_encoder_right
   artifact-name: halcyon_kyria_right_cc_encoder
 - board: halcyon_wireless//zmk
+  shield: halcyon_kyria_left mod_battery_coincell mod_2switch
+  artifact-name: halcyon_kyria_left_cc_2switch
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_kyria_left mod_battery_coincell mod_2switch mod_cirque_central
+  artifact-name: halcyon_kyria_left_cc_2switch_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_kyria_right mod_battery_coincell mod_2switch
+  artifact-name: halcyon_kyria_right_cc_2switch
+- board: halcyon_wireless//zmk
   shield: halcyon_kyria_left mod_battery_lipo
   artifact-name: halcyon_kyria_left_lp
   cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
@@ -101,6 +113,18 @@ include:
 - board: halcyon_wireless//zmk
   shield: halcyon_kyria_right mod_battery_lipo mod_encoder_right
   artifact-name: halcyon_kyria_right_lp_encoder
+- board: halcyon_wireless//zmk
+  shield: halcyon_kyria_left mod_battery_lipo mod_2switch
+  artifact-name: halcyon_kyria_left_lp_2switch
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_kyria_left mod_battery_lipo mod_2switch mod_cirque_central
+  artifact-name: halcyon_kyria_left_lp_2switch_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_kyria_right mod_battery_lipo mod_2switch
+  artifact-name: halcyon_kyria_right_lp_2switch
 - board: halcyon_dongle//zmk
   shield: halcyon_corne_dongle mod_cirque_central
   artifact-name: halcyon_corne_dongle
@@ -155,6 +179,18 @@ include:
   shield: halcyon_corne_right mod_battery_coincell mod_encoder_right
   artifact-name: halcyon_corne_right_cc_encoder
 - board: halcyon_wireless//zmk
+  shield: halcyon_corne_left mod_battery_coincell mod_2switch
+  artifact-name: halcyon_corne_left_cc_2switch
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_corne_left mod_battery_coincell mod_2switch mod_cirque_central
+  artifact-name: halcyon_corne_left_cc_2switch_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_corne_right mod_battery_coincell mod_2switch
+  artifact-name: halcyon_corne_right_cc_2switch
+- board: halcyon_wireless//zmk
   shield: halcyon_corne_left mod_battery_lipo
   artifact-name: halcyon_corne_left_lp
   cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
@@ -202,6 +238,18 @@ include:
 - board: halcyon_wireless//zmk
   shield: halcyon_corne_right mod_battery_lipo mod_encoder_right
   artifact-name: halcyon_corne_right_lp_encoder
+- board: halcyon_wireless//zmk
+  shield: halcyon_corne_left mod_battery_lipo mod_2switch
+  artifact-name: halcyon_corne_left_lp_2switch
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_corne_left mod_battery_lipo mod_2switch mod_cirque_central
+  artifact-name: halcyon_corne_left_lp_2switch_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_corne_right mod_battery_lipo mod_2switch
+  artifact-name: halcyon_corne_right_lp_2switch
 - board: halcyon_dongle//zmk
   shield: halcyon_ferris_dongle mod_cirque_central
   artifact-name: halcyon_ferris_dongle
@@ -256,6 +304,18 @@ include:
   shield: halcyon_ferris_right mod_battery_coincell mod_encoder_right
   artifact-name: halcyon_ferris_right_cc_encoder
 - board: halcyon_wireless//zmk
+  shield: halcyon_ferris_left mod_battery_coincell mod_2switch
+  artifact-name: halcyon_ferris_left_cc_2switch
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_ferris_left mod_battery_coincell mod_2switch mod_cirque_central
+  artifact-name: halcyon_ferris_left_cc_2switch_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_ferris_right mod_battery_coincell mod_2switch
+  artifact-name: halcyon_ferris_right_cc_2switch
+- board: halcyon_wireless//zmk
   shield: halcyon_ferris_left mod_battery_lipo
   artifact-name: halcyon_ferris_left_lp
   cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
@@ -303,6 +363,18 @@ include:
 - board: halcyon_wireless//zmk
   shield: halcyon_ferris_right mod_battery_lipo mod_encoder_right
   artifact-name: halcyon_ferris_right_lp_encoder
+- board: halcyon_wireless//zmk
+  shield: halcyon_ferris_left mod_battery_lipo mod_2switch
+  artifact-name: halcyon_ferris_left_lp_2switch
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_ferris_left mod_battery_lipo mod_2switch mod_cirque_central
+  artifact-name: halcyon_ferris_left_lp_2switch_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_ferris_right mod_battery_lipo mod_2switch
+  artifact-name: halcyon_ferris_right_lp_2switch
 - board: halcyon_dongle//zmk
   shield: halcyon_elora_dongle mod_cirque_central
   artifact-name: halcyon_elora_dongle
@@ -357,6 +429,18 @@ include:
   shield: halcyon_elora_right mod_battery_coincell mod_encoder_right
   artifact-name: halcyon_elora_right_cc_encoder
 - board: halcyon_wireless//zmk
+  shield: halcyon_elora_left mod_battery_coincell mod_2switch
+  artifact-name: halcyon_elora_left_cc_2switch
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_elora_left mod_battery_coincell mod_2switch mod_cirque_central
+  artifact-name: halcyon_elora_left_cc_2switch_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_elora_right mod_battery_coincell mod_2switch
+  artifact-name: halcyon_elora_right_cc_2switch
+- board: halcyon_wireless//zmk
   shield: halcyon_elora_left mod_battery_lipo
   artifact-name: halcyon_elora_left_lp
   cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
@@ -404,6 +488,18 @@ include:
 - board: halcyon_wireless//zmk
   shield: halcyon_elora_right mod_battery_lipo mod_encoder_right
   artifact-name: halcyon_elora_right_lp_encoder
+- board: halcyon_wireless//zmk
+  shield: halcyon_elora_left mod_battery_lipo mod_2switch
+  artifact-name: halcyon_elora_left_lp_2switch
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_elora_left mod_battery_lipo mod_2switch mod_cirque_central
+  artifact-name: halcyon_elora_left_lp_2switch_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_elora_right mod_battery_lipo mod_2switch
+  artifact-name: halcyon_elora_right_lp_2switch
 - board: halcyon_dongle//zmk
   shield: halcyon_lily58_dongle mod_cirque_central
   artifact-name: halcyon_lily58_dongle
@@ -458,6 +554,18 @@ include:
   shield: halcyon_lily58_right mod_battery_coincell mod_encoder_right
   artifact-name: halcyon_lily58_right_cc_encoder
 - board: halcyon_wireless//zmk
+  shield: halcyon_lily58_left mod_battery_coincell mod_2switch
+  artifact-name: halcyon_lily58_left_cc_2switch
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_lily58_left mod_battery_coincell mod_2switch mod_cirque_central
+  artifact-name: halcyon_lily58_left_cc_2switch_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_lily58_right mod_battery_coincell mod_2switch
+  artifact-name: halcyon_lily58_right_cc_2switch
+- board: halcyon_wireless//zmk
   shield: halcyon_lily58_left mod_battery_lipo
   artifact-name: halcyon_lily58_left_lp
   cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
@@ -505,6 +613,18 @@ include:
 - board: halcyon_wireless//zmk
   shield: halcyon_lily58_right mod_battery_lipo mod_encoder_right
   artifact-name: halcyon_lily58_right_lp_encoder
+- board: halcyon_wireless//zmk
+  shield: halcyon_lily58_left mod_battery_lipo mod_2switch
+  artifact-name: halcyon_lily58_left_lp_2switch
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_lily58_left mod_battery_lipo mod_2switch mod_cirque_central
+  artifact-name: halcyon_lily58_left_lp_2switch_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_lily58_right mod_battery_lipo mod_2switch
+  artifact-name: halcyon_lily58_right_lp_2switch
 - board: halcyon_dongle//zmk
   shield: halcyon_sofle_v2_dongle mod_cirque_central
   artifact-name: halcyon_sofle_v2_dongle
@@ -559,6 +679,18 @@ include:
   shield: halcyon_sofle_v2_right mod_battery_coincell mod_encoder_right
   artifact-name: halcyon_sofle_v2_right_cc_encoder
 - board: halcyon_wireless//zmk
+  shield: halcyon_sofle_v2_left mod_battery_coincell mod_2switch
+  artifact-name: halcyon_sofle_v2_left_cc_2switch
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_sofle_v2_left mod_battery_coincell mod_2switch mod_cirque_central
+  artifact-name: halcyon_sofle_v2_left_cc_2switch_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_sofle_v2_right mod_battery_coincell mod_2switch
+  artifact-name: halcyon_sofle_v2_right_cc_2switch
+- board: halcyon_wireless//zmk
   shield: halcyon_sofle_v2_left mod_battery_lipo
   artifact-name: halcyon_sofle_v2_left_lp
   cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
@@ -606,6 +738,18 @@ include:
 - board: halcyon_wireless//zmk
   shield: halcyon_sofle_v2_right mod_battery_lipo mod_encoder_right
   artifact-name: halcyon_sofle_v2_right_lp_encoder
+- board: halcyon_wireless//zmk
+  shield: halcyon_sofle_v2_left mod_battery_lipo mod_2switch
+  artifact-name: halcyon_sofle_v2_left_lp_2switch
+  cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=n
+- board: halcyon_wireless//zmk
+  shield: halcyon_sofle_v2_left mod_battery_lipo mod_2switch mod_cirque_central
+  artifact-name: halcyon_sofle_v2_left_lp_2switch_central
+  cmake-args: -DCONFIG_ZMK_STUDIO=y
+  snippet: studio-rpc-usb-uart
+- board: halcyon_wireless//zmk
+  shield: halcyon_sofle_v2_right mod_battery_lipo mod_2switch
+  artifact-name: halcyon_sofle_v2_right_lp_2switch
 - board: halcyon_wireless//zmk
   shield: settings_reset
 - board: halcyon_dongle//zmk
