@@ -1,0 +1,11 @@
+/*
+ * Copyright (c) 2026 Splitkb.com
+ *
+ * SPDX-License-Identifier: MIT
+ */
+
+#include "mod_trackpoint_common.dtsi"
+
+&trackpoint_listener {
+    status = "okay";
+};

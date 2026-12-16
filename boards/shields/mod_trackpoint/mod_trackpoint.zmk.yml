@@ -1,0 +1,8 @@
+file_format: "1"
+id: mod_trackpoint
+name: Halcyon TrackPoint
+type: shield
+url: https://splitkb.com
+requires: [vik]
+features:
+  - pointer

@@ -1,0 +1,18 @@
+# Copyright (c) 2026 Splitkb.com
+# SPDX-License-Identifier: MIT
+
+config SHIELD_MOD_TRACKPOINT_COMMON
+    def_bool $(shields_list_contains,mod_trackpoint_common)
+    imply ZMK_POINTING
+
+config SHIELD_MOD_TRACKPOINT_CENTRAL
+    def_bool $(shields_list_contains,mod_trackpoint_central)
+    select SHIELD_MOD_TRACKPOINT_COMMON
+
+config SHIELD_MOD_TRACKPOINT_HW
+    def_bool $(shields_list_contains,mod_trackpoint_hw)
+    select SHIELD_MOD_TRACKPOINT_COMMON
+
+config SHIELD_MOD_TRACKPOINT_CENTRAL_HW
+    def_bool $(shields_list_contains,mod_trackpoint_central_hw)
+    imply ZMK_POINTING

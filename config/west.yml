@@ -7,5 +7,8 @@ manifest:
       remote: splitkb
       revision: main+halcyon-fixes
       import: app/west.yml
+    - name: kb_zmk_ps2_mouse_trackpoint_driver
+      remote: splitkb
+      revision: main
   self:
     path: config
