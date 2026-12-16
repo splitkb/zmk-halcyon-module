@@ -5,4 +5,4 @@ type: shield
 url: https://splitkb.com
 requires: [vik]
 features:
-  - pointing
+  - pointer
