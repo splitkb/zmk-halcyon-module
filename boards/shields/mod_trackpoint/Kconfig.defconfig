@@ -1,0 +1,9 @@
+# Copyright (c) 2026 Splitkb.com
+# SPDX-License-Identifier: MIT
+
+if SHIELD_MOD_TRACKPOINT_HW || SHIELD_MOD_TRACKPOINT_CENTRAL_HW
+
+config PS2_UART_IDLE_RX_OFF
+    default y
+
+endif
